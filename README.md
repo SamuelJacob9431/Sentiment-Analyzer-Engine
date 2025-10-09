@@ -25,11 +25,13 @@ Sentiment-Analysis/
 ├── nb-classifier1.py # Main Python script with model & menu
 |── README.md # Project documentation
 
+---
 
 ## How it works:
 This project implements the Naive Bayes algorithm manually using probability theory:
 ## P(class | words) ∝ P(class) × Π P(word_i | class)
 
+---
 
 ## Steps:
 
@@ -44,7 +46,7 @@ Apply Laplace smoothing to handle unseen words.
 Use log probabilities for numerical stability.
 
 Convert results into normalized probability-based confidence scores.
-
+---
 ## Technologies Used
 
 1)Python 3
@@ -54,3 +56,5 @@ Convert results into normalized probability-based confidence scores.
 3)CSV Dataset (Amazon Reviews)
 
 Don't forget to star! :)
+
+### Will work on this further!
