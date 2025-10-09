@@ -20,10 +20,9 @@ The program supports both single review testing and multiple review analysis wit
 ## Project Structure
 
 Sentiment-Analysis/
-│
-├── amazon_review.csv # Dataset file (Amazon product reviews)
-├── nb-classifier1.py # Main Python script with model & menu
-|── README.md # Project documentation
+  - amazon_review.csv # Dataset file (Amazon product reviews)
+  - nb-classifier1.py # Main Python script with model & menu
+  - README.md # Project documentation
 
 ---
 
