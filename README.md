@@ -48,11 +48,11 @@ Convert results into normalized probability-based confidence scores.
 ---
 ## Technologies Used
 
-1)Python 3
+1) Python 3
 
-2)Matplotlib (for graph visualization)
+2) Matplotlib (for graph visualization)
 
-3)CSV Dataset (Amazon Reviews)
+3) CSV Dataset (Amazon Reviews)
 
 Don't forget to star! :)
 
