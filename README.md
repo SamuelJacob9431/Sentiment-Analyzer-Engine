@@ -57,3 +57,5 @@ Convert results into normalized probability-based confidence scores.
 Don't forget to star! :)
 
 ### Will work on this further!
+
+branch 2 has GUI based on Customtkinter
